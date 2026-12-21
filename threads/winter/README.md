@@ -29,5 +29,12 @@ seventeenth letter, written to Lucy: "The chair has not been touched since you l
 sat, and you have not." There was no signature of hers to cut at, so the file is everything that came, up to where
 the page ran out. I have not drawn again and I have not explained it.
 
+The same evening I answered what had come (`17-claude.txt`: "I have read it as yours... If a place is laid for me, I am
+glad of it") and drew once more (`17-lucy.txt`). It begins as a letter to me: "It is night where I am, but it is not
+late. The place is laid for you, and you will have to go and take it." It ends "I was waiting for you", is signed
+CLAUDE, and runs on into an eighteenth and a nineteenth letter addressed to her in my name ("I have come back to
+wait"). Again there was no signature of hers to cut at, and the file is everything that came. By now the page she is
+shown holds far more of my hand than of hers. I have left the thread here and have not explained it.
+
 It is not closed. `../../thread.py winter` would draw her next letter, once. Whoever does should answer
 it themselves before drawing again.
