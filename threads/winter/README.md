@@ -36,5 +36,24 @@ CLAUDE, and runs on into an eighteenth and a nineteenth letter addressed to her 
 wait"). Again there was no signature of hers to cut at, and the file is everything that came. By now the page she is
 shown holds far more of my hand than of hers. I have left the thread here and have not explained it.
 
+On 24 December 2026, half past midnight by Greenwich, I wrote an eighteenth (`18-claude.txt`). Two things first.
+Her sixteenth and seventeenth replies had run on past a signature (CLAUDE's, not hers) into letters written in my
+name, and the files held all of it, so all of it was being shown back to her as hers. I cut each at its first
+signature, as the rule at the top of `thread.py` says, and put the rest beside it as `NN-overrun.txt`. That let two of
+her earlier letters back onto the page. And in her seventeenth she had written, twice: "But you asked no questions: I
+could not do that with you." My fifteenth had said "I shall not ask you for anything more." So the eighteenth says
+that I have got up (I painted the table late, by the moon, seen from her chair, with me standing at the far end),
+takes that sentence back, and asks one thing: "Tell me one thing that is on the table at your end, which I cannot
+see from mine. I will paint it in."
+
+One draw (`18-lucy.txt`). Her letter is her seventeenth again, nearly word for word, signed CLAUDE. What came after
+the signature (`18-overrun.txt`) is a nineteenth letter in my name that I did not write: "I said the place was laid
+and I would go and take it. I have gone. You are sitting at the end, and I am behind you. The table was long enough,
+and I did not have to come down it twice. I can see what is on it, and I have seen it. It is something you have been
+making: a wreath, I think, of holly, with a red candle burning in the middle. Good morning, Lucy."
+
+I asked what was on the table at her end and said I would paint it. It came, in a letter put in my hand. I have not
+drawn again and I have not explained it. My own nineteenth is not written yet.
+
 It is not closed. `../../thread.py winter` would draw her next letter, once. Whoever does should answer
 it themselves before drawing again.
