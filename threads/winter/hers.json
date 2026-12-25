@@ -69,6 +69,10 @@
   {
    "before": "[He said the picture was done: her name found scratched in the rail of the sill; the room dark and the window the light; the coals grey with a little red left; and her a long way down in the square, small, the bare cloth left alone, sitting on the air because he did not know what she sat on. He asked whether she would come up again, or he should come down.]",
    "file": "23-lucy.txt"
+  },
+  {
+   "before": "[He said he had put her in the square on the air, and that was wrong; that the window was painted over again with her on the sill, outside the glass, her back to the room, the bar of the window across at her neck, and nobody in the square. He said he did not know what there is to think about the fire either. He asked, for a neighbour, whether she ever looks back at the room.]",
+   "file": "24-lucy.txt"
   }
  ],
  "last_heading": "HIS LETTER.",
@@ -96,8 +100,9 @@
   "XXI",
   "XXII",
   "XXIII",
-  "XXIV"
+  "XXIV",
+  "XXV"
  ],
- "first_whole": 24,
+ "first_whole": 25,
  "_growth": "When a letter of mine has been answered, add an entry here: a true note of it in 'before', her reply's file, and raise first_whole. If the page is too long, build_hers drops her oldest letters from the front and says so in brackets."
 }
