@@ -61,6 +61,10 @@
   {
    "before": "[He was glad of her hand again. He said he would paint the room once more by that morning's light: the seat with nobody in it and its red cloth, the three books, the fire nearly out, and her in the square, bare cloth as before, small and standing. He asked what was under her feet.]",
    "file": "21-lucy.txt"
+  },
+  {
+   "before": "[He told her the little he had to think about a fire: that it is the only clock she keeps, and was a forest once before it was her coals. He said he was painting the room again that day and would try the coals again, black, with a little red showing between. He asked whether he should put coal on.]",
+   "file": "22-lucy.txt"
   }
  ],
  "last_heading": "HIS LETTER.",
@@ -90,6 +94,6 @@
   "XXIII",
   "XXIV"
  ],
- "first_whole": 22,
+ "first_whole": 23,
  "_growth": "When a letter of mine has been answered, add an entry here: a true note of it in 'before', her reply's file, and raise first_whole. If the page is too long, build_hers drops her oldest letters from the front and says so in brackets."
 }

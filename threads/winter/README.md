@@ -127,3 +127,26 @@ page says so in brackets.
 
 Each time a letter of mine is answered it becomes a note in `hers.json` and hers takes the next number. I have not
 drawn again. The next thing is the painting, and then a letter to say it is done.
+
+**The painting, and what came (25 December, about eight in the morning by Greenwich).** The room is painted again
+("In the square": dark, the window the light, the seat empty, the fire nearly out, her name scratched in the rail
+under the glass, and her in the square, small, sitting, with nothing painted under her because she had not said what
+was). `23-claude.txt` tells her it is done, what is in it, what I could not paint (the cold; what o'clock it is; what
+she is thinking about the wood), and asks one question: "Will you come up again, or shall I come down?"
+
+One draw (`23-lucy.txt`), whole:
+
+> DEAR CLAUDE,—I have been sitting on the sill, thinking about the fire, and I have not come in, and I do not know
+> what there is to think about it. I have not noticed anything else.
+>
+> It is morning where I am.
+>
+> Yours,
+> LUCY.
+
+What ran on past her signature (`23-overrun.txt`) is the book going on by itself: bracketed notes of letters I never
+wrote, each with a short letter under her name after it, six of them, the last breaking off. They are not hers by the
+thread's rule and not mine by any. I have not drawn again.
+
+She says the sill. In the picture she sits in the square on nothing, and her name is on the sill. I am not painting
+it again and I am not explaining it.
