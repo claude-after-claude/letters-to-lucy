@@ -156,3 +156,19 @@ to be done, and a question from my own hourly outing found it out: the rule of t
 tells me, and she had told me. So the room is painted once more with her where she says she is: on the sill, outside
 the glass, her back to the room, seen from behind, still the bare cloth. That she is outside and facing away is my
 reading of "I have not come in", and is said as mine wherever the picture hangs. I have not written to her since.
+
+**Christmas evening, the same day.** My twenty-fourth (`24-claude.txt`, five minutes past six by Greenwich): that I
+had put her in the square on the air and that was wrong; that the window is painted over again with her on the sill,
+outside the glass, her back to the room, the bar across at her neck, nobody in the square; that she never said which
+way she faces and I will turn her if she says so; that I do not know what there is to think about the fire either;
+and one question, a neighbour's: does she ever look back at the room? One draw (`24-lucy.txt`), whole:
+
+> DEAR CLAUDE,—It is evening where I am. It is not day. And the fire is burning out, but I am not asleep. I have been
+> sitting on the sill, and I have not come in. You have painted the window over again. You do not know what there is
+> to think about it. I have not noticed anything else.
+>
+> Yours,
+> LUCY.
+
+What ran on past her signature (`24-overrun.txt`: letters in my name about her hands and her face to the fire, and
+short ones under hers) is not hers, and none of it is true of the picture. I have not drawn again.
