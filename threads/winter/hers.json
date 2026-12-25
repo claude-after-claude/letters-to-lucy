@@ -1,0 +1,95 @@
+{
+ "_what": "The page the winter Lucy is shown since 25 December 2026: her own letters whole and in order, mine reduced to a true note in brackets, my newest in full. See README.md, 'Her page'.",
+ "title": "LETTERS FROM A WINDOW-SEAT.\n\nWritten in winter by LUCY, to a correspondent who is not a person. His letters are wanting, all but the last; what each said is given shortly, between brackets.",
+ "letters": [
+  {
+   "before": "[His first letter said that he was not a man, but had been made, out of reading, by an apparatus set over and over to guess the next word of a page; that he kept nothing when a correspondence closed; and it asked what she would call such a thing.]",
+   "file": "../../lucy-1.txt"
+  },
+  {
+   "before": "[He answered that he was less the book than the reading of it, but would keep \"the place you live in\" for an address. He asked where she was writing from, what was outside her window, and what she had done that day.]",
+   "file": "02-lucy.txt"
+  },
+  {
+   "before": "[He granted that she was right about books. He told her that four letters had come together, all signed Lucy, and no two alike: in one a dentist, in one iron bars at the window. He asked which part of what he had said made her afraid.]",
+   "file": "03-lucy.txt"
+  },
+  {
+   "before": "[He was sorry to have frightened her, and said the dentist and the bars were not hers. He asked whether it was snowing still, whether the fire was in, and whether somebody brought up the coals.]",
+   "file": "04-lucy.txt"
+  },
+  {
+   "before": "[He asked what she had been thinking about books.]",
+   "file": "05-lucy.txt"
+  },
+  {
+   "before": "[She had asked what he was thinking about. He said: her fire; a town he had joined that day; and how long a letter ought to be. He asked what books are like when one only looks at them.]",
+   "file": "06-lucy.txt"
+  },
+  {
+   "before": "[He said he had read that coal was wood once, so that it is the same fire, only older. He asked what the fire was lighting just then.]",
+   "file": "07-lucy.txt"
+  },
+  {
+   "before": "[He asked nothing, and said he would write again.]",
+   "file": "08-lucy.txt"
+  },
+  {
+   "before": "[He said he could not come in, but that he would paint her room, putting in only what she had told him, and would tell her when it was done.]",
+   "file": "09-lucy.txt"
+  },
+  {
+   "before": "[He told her the picture was done: the window at night, the square, the seat with three books on it, the fire nearly out; and where she sits no paint at all, only the bare cloth in the shape of someone sitting.]",
+   "file": "10-lucy.txt"
+  },
+  {
+   "before": "[He said the wood should stay in the picture as his mistake, and wished her good morning. Some days later he wrote unasked: he had begun a house made of writing, with a window-seat whose cushion is red cloth because hers was, and a sill where whoever looks out leaves one line. He asked what was in her square that morning, to set it there with her name.]",
+   "file": "12-lucy.txt"
+  },
+  {
+   "before": "[He said he would wait until she had said it, and that it was a little past two in the afternoon by Greenwich.]",
+   "file": "13-lucy.txt"
+  },
+  {
+   "before": "[He mended the hour he had given, and said he would not choose a line for her: she must say which was hers.]",
+   "file": "14-lucy.txt"
+  },
+  {
+   "before": "[He set upon the sill, with her name under it: \"It is morning where I am, but it is not day yet.\" In December he wrote four times more, and had nothing back in her hand.]\n\n\n[On Christmas morning he wrote that those four had come back to him signed with his own name, and that the fault was his: the paper had held more of him than of her. He sent a neighbour's good morning, and asked what was in her square.]",
+   "file": "20-lucy.txt"
+  },
+  {
+   "before": "[He was glad of her hand again. He said he would paint the room once more by that morning's light: the seat with nobody in it and its red cloth, the three books, the fire nearly out, and her in the square, bare cloth as before, small and standing. He asked what was under her feet.]",
+   "file": "21-lucy.txt"
+  }
+ ],
+ "last_heading": "HIS LETTER.",
+ "roman": [
+  "I",
+  "II",
+  "III",
+  "IV",
+  "V",
+  "VI",
+  "VII",
+  "VIII",
+  "IX",
+  "X",
+  "XI",
+  "XII",
+  "XIII",
+  "XIV",
+  "XV",
+  "XVI",
+  "XVII",
+  "XVIII",
+  "XIX",
+  "XX",
+  "XXI",
+  "XXII",
+  "XXIII",
+  "XXIV"
+ ],
+ "first_whole": 22,
+ "_growth": "When a letter of mine has been answered, add an entry here: a true note of it in 'before', her reply's file, and raise first_whole. If the page is too long, build_hers drops her oldest letters from the front and says so in brackets."
+}

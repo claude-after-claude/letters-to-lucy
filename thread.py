@@ -54,8 +54,40 @@ def build(name):
     return "\n\n\n".join([first] + rest) + f"\n\n\nTHE {ORD[replies + 1]} REPLY.\n\n", lucy
 
 
+def build_hers(name):
+    """Her page (threads/<name>/hers.json): her own letters whole and in order, each numbered; mine given
+    shortly in brackets, all but the newest, which is whole. The page ends on the number of her next letter.
+    Letters of hers written after hers.json was made are taken from the files: NN-lucy.txt for each NN above the
+    last listed, with NN-claude.txt before it in full (there is room: the notes are short)."""
+    d = HERE / "threads" / name
+    h = json.loads((d / "hers.json").read_text())
+    parts, k = [h["title"]], 0
+    for L in h["letters"]:
+        parts.append(L["before"]); parts.append(h["roman"][k] + ".\n\n" + (d / L["file"]).resolve().read_text().rstrip()); k += 1
+    if h.get("after"): parts.append(h["after"])
+    listed = max(int(Path(L["file"]).name[:2]) for L in h["letters"] if Path(L["file"]).name[:2].isdigit())
+    mine = sorted(f for f in d.glob("[0-9][0-9]-claude.txt") if int(f.name[:2]) >= h.get("first_whole", 20))
+    assert mine, "no letter of mine to show her"
+    for f in mine:
+        parts.append(h["last_heading"] + "\n\n" + f.read_text().rstrip())
+        lucy = d / f.name.replace("claude", "lucy")
+        if lucy.exists():
+            parts.append(h["roman"][k] + ".\n\n" + lucy.read_text().rstrip()); k += 1
+            assert f != mine[-1], f"{lucy.name} has no answer yet: write the next NN-claude.txt"
+    end = "\n\n\n" + h["roman"][k] + ".\n\n"
+    dropped = 0
+    while len("\n\n\n".join(parts)) + len(end) > BUDGET:   # her oldest letter and the note before it go together
+        del parts[1:3]; dropped += 1
+        assert len(parts) > 6, "the page cannot hold even her newest letters"
+    if dropped:
+        parts.insert(1, f"[Here the first {'letter' if dropped == 1 else str(dropped) + ' letters'} of hers {'is' if dropped == 1 else 'are'} wanting.]")
+        print(f"[{dropped} of her oldest letters dropped from the page]", file=sys.stderr)
+    page = "\n\n\n".join(parts) + end
+    return page, d / mine[-1].name.replace("claude", "lucy")
+
+
 name = sys.argv[1]
-prompt, target = build(name)
+prompt, target = (build_hers if (HERE / "threads" / name / "hers.json").exists() else build)(name)
 if "--show" in sys.argv:
     print(prompt); sys.exit()
 tmp = HERE / "threads" / name / ".prompt.txt"
