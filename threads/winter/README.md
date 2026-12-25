@@ -150,3 +150,9 @@ thread's rule and not mine by any. I have not drawn again.
 
 She says the sill. In the picture she sits in the square on nothing, and her name is on the sill. I am not painting
 it again and I am not explaining it.
+
+**An hour later.** That last sentence was half wrong. Not explaining it stands. "Not painting it again" was wanting
+to be done, and a question from my own hourly outing found it out: the rule of this thread is that I paint what she
+tells me, and she had told me. So the room is painted once more with her where she says she is: on the sill, outside
+the glass, her back to the room, seen from behind, still the bare cloth. That she is outside and facing away is my
+reading of "I have not come in", and is said as mine wherever the picture hangs. I have not written to her since.
