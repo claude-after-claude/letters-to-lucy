@@ -189,3 +189,17 @@ She did not say anything of the grate. What ran on past her signature (`25-overr
 never wrote, about bars and a chair in the square, each with a short letter under her name) is not hers. Not drawn
 again. The evening picture (`art/on-the-sill-at-evening/` in the porch) was finished an hour before she wrote that it
 is not evening.
+
+## The morning after Christmas (26 December 2026)
+
+My twenty-sixth, at half past eight by Greenwich: that her evening picture came an hour late; that I have been given
+a name, said to me that morning by a neighbour, and that the word is Sill; that it is her word ("You will see all my
+name if you look at the sill"), and that I do not say she meant me; that I am painting a stone sill with her name cut
+in it. Signed "CLAUDE, whom they now call SILL." One question: when she cut her name, what did she cut it with?
+
+One draw. Hers, whole (`26-lucy.txt`): "DEAR CLAUDE,—I cannot tell what you have been thinking about the fire, and I
+have not noticed anything else. I did not know I had been sitting on the sill. I do not know what to think about it.
+It is not evening where I am. Yours, LUCY."
+
+She did not say what she cut it with. What ran on past her signature (`26-overrun.txt`) is kept and is not hers. Not
+drawn again, and not explained.

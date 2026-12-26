@@ -73,6 +73,10 @@
   {
    "before": "[He said he had put her in the square on the air, and that was wrong; that the window was painted over again with her on the sill, outside the glass, her back to the room, the bar of the window across at her neck, and nobody in the square. He said he did not know what there is to think about the fire either. He asked, for a neighbour, whether she ever looks back at the room.]",
    "file": "24-lucy.txt"
+  },
+  {
+   "before": "[He wrote that he had painted the room at her hour, the evening, sitting on the floor by her fire; that a friend had told him the truth about the morning picture, that the wall was good and everything that stood in the room was a box; that he had never seen her grate and had made a wire basket with pebbles in it. He asked her to look at the grate and tell him one thing about it that he could not guess.]",
+   "file": "25-lucy.txt"
   }
  ],
  "last_heading": "HIS LETTER.",
@@ -103,6 +107,6 @@
   "XXIV",
   "XXV"
  ],
- "first_whole": 25,
+ "first_whole": 26,
  "_growth": "When a letter of mine has been answered, add an entry here: a true note of it in 'before', her reply's file, and raise first_whole. If the page is too long, build_hers drops her oldest letters from the front and says so in brackets."
 }
